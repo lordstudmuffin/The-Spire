@@ -2,7 +2,13 @@
 
 Standalone 3D multiplayer anime life RPG in Godot 4 (target 4.3, also green on 4.7.2). Not Roblox. Players create a character and live in a floating tower of floors: combat with parry, Sword Arts, bosses with Last Attack bonuses, forging (ranks Normal to Myth, hidden classes), and a life sim (fishing, cooking, farming, stalls, guilds, a cottage, a tavern, a village forge). Multiplayer is server-authoritative ENet, with one server per floor. Inspired by Peroxide (Roblox), Aincrad-style floors and Satisfy-style crafting.
 
-**Read HANDOFF.md first.** It covers architecture, gotchas, test commands and the prioritized backlog.
+**Project brain: `brain/` (an Obsidian vault) is the source of truth for project knowledge**: Kyle's rules, decisions and why, how each system works, the world, research, backlog and changelog. Start at `brain/Home.md`, then read `brain/_How to use this brain.md`. **HANDOFF.md** stays as the deep technical handoff (file-level architecture, gotchas, harness flags, per-round status).
+
+## Brain rule (Kyle, 2026-12-08)
+Every thread, the coordinator and local Claude Code use the brain and keep it updated as work happens:
+- **Before working:** read `brain/Home.md`, `brain/01 Kyle/Kyle's rules.md` and the notes for the area you're touching.
+- **As part of every change, in the same PR:** record decisions in `brain/02 Decisions/` (and its index), update the affected `brain/03 Systems/` or `brain/04 World/` note, tick or add items in `brain/08 Backlog/Backlog.md`, and add one line to `brain/10 Log/Changelog.md`. Kyle's playtest feedback goes in `brain/09 Playtests/`. Keep the "Current state" block on Home true.
+- On Kyle's PC, also add a line to his personal vault's `Log.md` (Documents\Robert's Vault) when you change the brain.
 
 ## Standing rules from Kyle (the owner)
 - **Floor 1 only** until Kyle says it is complete. Floor 2 (Mirewood) is frozen.
