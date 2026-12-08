@@ -7,3 +7,12 @@ Thumbs.db
 
 # Claude Code agent worktrees
 .claude/worktrees/
+
+# Obsidian (brain/ vault): keep notes and small config, not per-user state
+brain/.obsidian/workspace*.json
+brain/.obsidian/cache
+brain/.obsidian/plugins/
+brain/.obsidian/hotkeys.json
+brain/.obsidian/appearance.json
+brain/.obsidian/graph.json
+brain/.trash/

@@ -3,6 +3,8 @@
 Written 2026-10-25 20:30 UTC at Kyle's stop order. Read this before touching the project.
 The README covers features; this file covers how the project is built, tested and what to do next.
 
+> **Project brain (2026-12-08):** `brain/` is an Obsidian vault and the source of truth for project knowledge (Kyle's rules, decisions with the why, systems, world, research, backlog, changelog). Start at `brain/Home.md`. This file stays as the deep technical reference. Every change also updates the brain (decisions, systems, backlog, changelog) in the same PR; see `brain/_How to use this brain.md`.
+
 ## Standing rules from Kyle
 - Standalone 3D multiplayer anime life RPG, Godot 4 (decided, do not reopen). Not Roblox.
 - **Floor 1 only** until Kyle says it is complete. Floor 2 (Mirewood) exists but is frozen.
@@ -179,4 +181,4 @@ Kyle: "map is too small, visuals look bad, combat needs a lot of work (parrying)
 - Main build thread: all gameplay, UI, world, shaders, tests.
 - Since 20:46 UTC two threads: gameplay (logic, net, hud.gd behaviour, audio) and visuals (shaders/, render_profile, sky/lighting, world_art/world_props, vfx.gd, ui_theme.gd, ring_menu_style.gd, mob_plate.gd, player_status.gd, realm_banner.gd). Shared files take additive patches only.
 - Asset thread (support only, network-enabled env): downloads packs into assets/, updates LICENSES.md/CREATURES.md, and patches AssetLib additively on request.
-- Project memory (/tmp/claude/memory/team/silo/): anime-game-decisions.md, anime-game-visuals.md, anime-game-assets.md hold the decisions and gotchas above in more detail.
+- Project memory (/tmp/claude/memory/team/silo/): anime-game-decisions.md, anime-game-visuals.md, anime-game-assets.md hold the decisions and gotchas above in more detail. Since 2026-12-08 the `brain/` vault in this repo is the shared source of truth; keep it updated.
